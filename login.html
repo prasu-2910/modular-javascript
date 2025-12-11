@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Login</title>
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <h2>Login</h2>
+
+  <form id="login-form">
+    <input type="email" id="email" placeholder="Enter Email" required><br><br>
+    <input type="password" id="password" placeholder="Enter Password" required><br><br>
+    <button type="submit">Login</button>
+  </form>
+
+  <p>No account? <a href="signup.html">Signup</a></p>
+
+  <div id="footer"></div>
+
+  <script type="module">
+    import { navbar } from "./components/navbar.js";
+    import { footer } from "./components/footer.js";
+    import "./scripts/login.js";
+
+    document.getElementById("navbar").innerHTML = navbar();
+    document.getElementById("footer").innerHTML = footer();
+  </script>
+</body>
+</html>
